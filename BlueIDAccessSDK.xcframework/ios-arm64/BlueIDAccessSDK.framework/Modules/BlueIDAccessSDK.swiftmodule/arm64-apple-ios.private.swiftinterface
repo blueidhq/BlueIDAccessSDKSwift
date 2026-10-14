@@ -99,6 +99,7 @@ public struct BlueCommands {
   public let provisionAccessDevice: BlueIDAccessSDK::BlueAccessProvisionDeviceCommand
   public let pingAccessDevice: BlueIDAccessSDK::BlueAccessPingDeviceCommand
   public let pingUnclaimedAccessDevice: BlueIDAccessSDK::BlueAccessPingUnclaimedDeviceCommand
+  public let factoryResetUnclaimedAccessDevice: BlueIDAccessSDK::BlueAccessFactoryResetUnclaimedDeviceCommand
   public let unclaimAccessDevice: BlueIDAccessSDK::BlueUnclaimAccessDeviceCommand
   public let getWritableIdentities: BlueIDAccessSDK::BlueAccessGetWritableIdentitiesCommand
   public let clearBlacklist: BlueIDAccessSDK::BlueClearBlacklistCommand
@@ -229,9 +230,15 @@ public struct BlueVersion {
   public func runAsync(identityID: Swift::String, identifier: Swift::String, isDemo: Swift::Bool = false) async throws -> BlueIDAccessSDK::BlueVersionInfo
   @objc deinit
 }
-@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BlueAccessPingUnclaimedDeviceCommand : BlueIDAccessSDK::BlueSdkAsyncCommand {
-  public func runAsync(identityID: Swift::String, deviceID: Swift::String) async throws -> BlueIDAccessSDK::BlueVersionInfo
-  public func runAsync(identityID: Swift::String, identifier: Swift::String, isDemo: Swift::Bool = false) async throws -> BlueIDAccessSDK::BlueVersionInfo
+@_hasMissingDesignatedInitializers public class BlueAccessUnclaimedDeviceCommand<Response> : BlueIDAccessSDK::BlueSdkAsyncCommand {
+  public func runAsync(identityID: Swift::String, deviceID: Swift::String) async throws -> Response
+  public func runAsync(identityID: Swift::String, identifier: Swift::String, isDemo: Swift::Bool = false) async throws -> Response
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class BlueAccessFactoryResetUnclaimedDeviceCommand : BlueIDAccessSDK::BlueAccessUnclaimedDeviceCommand<Swift::Void> {
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class BlueAccessPingUnclaimedDeviceCommand : BlueIDAccessSDK::BlueAccessUnclaimedDeviceCommand<BlueIDAccessSDK::BlueVersionInfo> {
   @objc deinit
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BlueAccessProvisionDeviceCommand : BlueIDAccessSDK::BlueSdkAsyncCommand {

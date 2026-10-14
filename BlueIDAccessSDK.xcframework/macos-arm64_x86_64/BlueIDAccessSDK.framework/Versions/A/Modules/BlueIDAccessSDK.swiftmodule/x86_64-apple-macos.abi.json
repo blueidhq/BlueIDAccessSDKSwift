@@ -2691,6 +2691,51 @@
           },
           {
             "kind": "Var",
+            "name": "factoryResetUnclaimedAccessDevice",
+            "printedName": "factoryResetUnclaimedAccessDevice",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueAccessFactoryResetUnclaimedDeviceCommand",
+                "printedName": "BlueIDAccessSDK.BlueAccessFactoryResetUnclaimedDeviceCommand",
+                "usr": "s:15BlueIDAccessSDK0A40AccessFactoryResetUnclaimedDeviceCommandC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A8CommandsV33factoryResetUnclaimedAccessDeviceAA0ah7FactoryfgI7CommandCvp",
+            "mangledName": "$s15BlueIDAccessSDK0A8CommandsV33factoryResetUnclaimedAccessDeviceAA0ah7FactoryfgI7CommandCvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BlueAccessFactoryResetUnclaimedDeviceCommand",
+                    "printedName": "BlueIDAccessSDK.BlueAccessFactoryResetUnclaimedDeviceCommand",
+                    "usr": "s:15BlueIDAccessSDK0A40AccessFactoryResetUnclaimedDeviceCommandC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A8CommandsV33factoryResetUnclaimedAccessDeviceAA0ah7FactoryfgI7CommandCvg",
+                "mangledName": "$s15BlueIDAccessSDK0A8CommandsV33factoryResetUnclaimedAccessDeviceAA0ah7FactoryfgI7CommandCvg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "unclaimAccessDevice",
             "printedName": "unclaimAccessDevice",
             "children": [
@@ -7780,8 +7825,8 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "BlueAccessPingUnclaimedDeviceCommand",
-        "printedName": "BlueAccessPingUnclaimedDeviceCommand",
+        "name": "BlueAccessUnclaimedDeviceCommand",
+        "printedName": "BlueAccessUnclaimedDeviceCommand",
         "children": [
           {
             "kind": "Function",
@@ -7790,9 +7835,8 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "BlueVersionInfo",
-                "printedName": "BlueIDAccessSDK.BlueVersionInfo",
-                "usr": "s:15BlueIDAccessSDK0A11VersionInfoV"
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
               },
               {
                 "kind": "TypeNominal",
@@ -7808,9 +7852,11 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC8runAsync10identityID06deviceL0AA0A11VersionInfoVSS_SStYaKF",
-            "mangledName": "$s15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC8runAsync10identityID06deviceL0AA0A11VersionInfoVSS_SStYaKF",
+            "usr": "s:15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC8runAsync10identityID06deviceK0xSS_SStYaKF",
+            "mangledName": "$s15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC8runAsync10identityID06deviceK0xSS_SStYaKF",
             "moduleName": "BlueIDAccessSDK",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Response>",
             "declAttributes": [
               "AccessControl"
             ],
@@ -7824,9 +7870,8 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "BlueVersionInfo",
-                "printedName": "BlueIDAccessSDK.BlueVersionInfo",
-                "usr": "s:15BlueIDAccessSDK0A11VersionInfoV"
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
               },
               {
                 "kind": "TypeNominal",
@@ -7849,9 +7894,11 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC8runAsync10identityID10identifier6isDemoAA0A11VersionInfoVSS_SSSbtYaKF",
-            "mangledName": "$s15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC8runAsync10identityID10identifier6isDemoAA0A11VersionInfoVSS_SSSbtYaKF",
+            "usr": "s:15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC8runAsync10identityID10identifier6isDemoxSS_SSSbtYaKF",
+            "mangledName": "$s15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC8runAsync10identityID10identifier6isDemoxSS_SSSbtYaKF",
             "moduleName": "BlueIDAccessSDK",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Response>",
             "declAttributes": [
               "AccessControl"
             ],
@@ -7860,16 +7907,88 @@
           }
         ],
         "declKind": "Class",
+        "usr": "s:15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC",
+        "mangledName": "$s15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC",
+        "moduleName": "BlueIDAccessSDK",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<Response>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "superclassUsr": "s:15BlueIDAccessSDK0A15SdkAsyncCommandC",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "BlueIDAccessSDK.BlueSdkAsyncCommand"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BlueAccessFactoryResetUnclaimedDeviceCommand",
+        "printedName": "BlueAccessFactoryResetUnclaimedDeviceCommand",
+        "declKind": "Class",
+        "usr": "s:15BlueIDAccessSDK0A40AccessFactoryResetUnclaimedDeviceCommandC",
+        "mangledName": "$s15BlueIDAccessSDK0A40AccessFactoryResetUnclaimedDeviceCommandC",
+        "moduleName": "BlueIDAccessSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "superclassUsr": "s:15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "BlueIDAccessSDK.BlueAccessUnclaimedDeviceCommand<()>",
+          "BlueIDAccessSDK.BlueSdkAsyncCommand"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BlueAccessPingUnclaimedDeviceCommand",
+        "printedName": "BlueAccessPingUnclaimedDeviceCommand",
+        "declKind": "Class",
         "usr": "s:15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC",
         "mangledName": "$s15BlueIDAccessSDK0A32AccessPingUnclaimedDeviceCommandC",
         "moduleName": "BlueIDAccessSDK",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
-        "superclassUsr": "s:15BlueIDAccessSDK0A15SdkAsyncCommandC",
+        "superclassUsr": "s:15BlueIDAccessSDK0A28AccessUnclaimedDeviceCommandC",
         "hasMissingDesignatedInitializers": true,
-        "inheritsConvenienceInitializers": true,
         "superclassNames": [
+          "BlueIDAccessSDK.BlueAccessUnclaimedDeviceCommand<BlueIDAccessSDK.BlueVersionInfo>",
           "BlueIDAccessSDK.BlueSdkAsyncCommand"
         ],
         "conformances": [
@@ -150891,7 +151010,7 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueCommands.swift",
       "kind": "Dictionary",
-      "offset": 9519,
+      "offset": 9721,
       "length": 3,
       "value": "[]"
     },
@@ -151019,7 +151138,7 @@
       "kind": "StringLiteral",
       "offset": 116,
       "length": 9,
-      "value": "\"12.64.0\""
+      "value": "\"12.65.0\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccess.swift",
@@ -151064,30 +151183,16 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessPingUnclaimedDeviceCommand.swift",
-      "kind": "IntegerLiteral",
-      "offset": 224,
-      "length": 2,
-      "value": "50"
-    },
-    {
-      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessPingUnclaimedDeviceCommand.swift",
-      "kind": "IntegerLiteral",
-      "offset": 229,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessPingUnclaimedDeviceCommand.swift",
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessUnclaimedDeviceCommand.swift",
       "kind": "Dictionary",
-      "offset": 443,
+      "offset": 624,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessPingUnclaimedDeviceCommand.swift",
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccessUnclaimedDeviceCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 1891,
+      "offset": 2394,
       "length": 5,
       "value": "false"
     },

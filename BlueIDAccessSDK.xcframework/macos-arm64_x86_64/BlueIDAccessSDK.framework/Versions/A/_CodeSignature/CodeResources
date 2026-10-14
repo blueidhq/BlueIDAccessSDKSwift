@@ -26,70 +26,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1lxlQX8/a8A1LQlk7mO++Bo7YiaBHwF1f90QDV8xLHo=
+			+puqqDvIfICb33oz/8DUsJCStdKemK3/zwU6ekXUfUA=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wAkArxcfTXF06bdpEkAyI9yxxbPI3wrWghFEY4TSDJQ=
+			OmkVWy75V46BUY3mVaHghUjCX+23f9vt/I0Q1eYu1O8=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H4sXG6X1C4He8O4U7WBXOCcu2I1FClcjznE53DP9D6A=
+			Em+wlA3F+X4i9jaiqkfaHXZCQqgUXSbgjFCXtl5o5kI=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wAkArxcfTXF06bdpEkAyI9yxxbPI3wrWghFEY4TSDJQ=
+			OmkVWy75V46BUY3mVaHghUjCX+23f9vt/I0Q1eYu1O8=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WE6fe+78Wyd6iUkG9kddDOVU2+ctOGO7ems86HcHSSI=
+			2KCP3XE7MOBpatJ1ozuN0Rq4EOE455I7if/mWfr75R0=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1lxlQX8/a8A1LQlk7mO++Bo7YiaBHwF1f90QDV8xLHo=
+			+puqqDvIfICb33oz/8DUsJCStdKemK3/zwU6ekXUfUA=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9itOUIL35FK0ErniVT1QmxLNRmwCenxsC7wpCTKQeOA=
+			bxk4DhcZcTtUaMPK3owW69t4oEbqy6vPqNNwK6is09I=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zQuol6RXTammdf/m5/+WnvTuzkqi3ohz59LlIzsFdm0=
+			xGPa88/M4sQtIt2sp+iCfE1jjlW10Zoc23MflJRHMWU=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9itOUIL35FK0ErniVT1QmxLNRmwCenxsC7wpCTKQeOA=
+			bxk4DhcZcTtUaMPK3owW69t4oEbqy6vPqNNwK6is09I=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7wuO3ijyBlCNmFxoOGD7LzLHsy1pv0m7fML2l8/9hUQ=
+			+vXIjNWlZlvRsP7zqQxXQ8XcZ3260/IlCwO8BK+8Syg=
 			</data>
 		</dict>
 		<key>Resources/Info.plist</key>
