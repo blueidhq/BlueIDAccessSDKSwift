@@ -111,12 +111,14 @@ public struct BlueCommands {
   public let getSystemStatus: BlueIDAccessSDK::BlueGetSystemStatusCommand
   public let getFirmwareUpdateCatalog: BlueIDAccessSDK::BlueGetFirmwareUpdateCatalogCommand
   public let getDeviceLastSynchronization: BlueIDAccessSDK::BlueGetDeviceLastSynchronizationCommand
+  public let getDeviceServiceStatus: BlueIDAccessSDK::BlueGetDeviceServiceStatusCommand
   public let provisioningNGDevice: BlueIDAccessSDK::BlueNGDeviceProvisioningCommand
   public let updateAvr: BlueIDAccessSDK::BlueUpdateAccessDeviceAVRCommand
   public let checkIfAVRUpdateAvailableCommand: BlueIDAccessSDK::BlueCheckIfAVRUpdateAvailableCommand
   public let espFirmwareUpdate: BlueIDAccessSDK::BlueUpdateESPFirmwareCommand
   public let createLegacyProvisioning: BlueIDAccessSDK::BlueCreateLegacyProvisioningCommand
   public let openAppSettings: BlueIDAccessSDK::BlueOpenAppSettingsCommand
+  public let terminateConnection: BlueIDAccessSDK::BlueTerminateConnectionCommand
   public let prepareLegacyDevice: BlueIDAccessSDK::BluePrepareLegacyDevice
   public let updateAccessDeviceFirmware: BlueIDAccessSDK::BlueUpdateAccessDeviceFirmwareCommand
   public let UNSAFE_clearData: BlueIDAccessSDK::BlueClearDataCommand
@@ -693,6 +695,10 @@ public typealias BlueCardBoundNfcApplicationClearConfirmation = @Sendable (BlueI
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BlueGetSystemStatusCommand : BlueIDAccessSDK::BlueSdkAsyncCommand {
   public func runAsync(identityID: Swift::String, deviceID: Swift::String) async throws -> BlueIDAccessSDK::BlueSystemStatusExt
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BlueGetDeviceServiceStatusCommand : BlueIDAccessSDK::BlueSdkAsyncCommand {
+  public func runAsync(identityID: Swift::String, deviceID: Swift::String, status: BlueIDAccessSDK::BlueSystemStatus) async throws -> BlueIDAccessSDK::BlueSystemStatusExt
   @objc deinit
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BlueGetDeviceLastSynchronizationCommand : BlueIDAccessSDK::BlueSdkAsyncCommand {
@@ -4935,6 +4941,82 @@ nonisolated public struct BlueAccessObjectTemplate : Swift::Sendable {
   public var unknownFields: SwiftProtobuf::UnknownStorage
   nonisolated public init()
 }
+nonisolated public struct BlueAccessObjectDevice : Swift::Sendable {
+  nonisolated public var deviceID: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasDeviceID: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearDeviceID()
+  nonisolated public var hardwareType: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasHardwareType: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearHardwareType()
+  nonisolated public var vendorName: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasVendorName: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearVendorName()
+  nonisolated public var hardwareName: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasHardwareName: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearHardwareName()
+  nonisolated public var hardwareVersion: Swift::UInt32 {
+    get
+    set
+  }
+  nonisolated public var hasHardwareVersion: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearHardwareVersion()
+  nonisolated public var serialNumber: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasSerialNumber: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearSerialNumber()
+  nonisolated public var claimedAt: Swift::String {
+    get
+    set
+  }
+  nonisolated public var hasClaimedAt: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearClaimedAt()
+  nonisolated public var applicationVersion: Swift::UInt32 {
+    get
+    set
+  }
+  nonisolated public var hasApplicationVersion: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearApplicationVersion()
+  nonisolated public var applicationVersionTest: Swift::UInt32 {
+    get
+    set
+  }
+  nonisolated public var hasApplicationVersionTest: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func clearApplicationVersionTest()
+  public var unknownFields: SwiftProtobuf::UnknownStorage
+  nonisolated public init()
+}
 nonisolated public struct BlueAccessObject : Swift::Sendable {
   nonisolated public var id: Swift::String {
     get
@@ -4971,6 +5053,7 @@ nonisolated public struct BlueAccessObject : Swift::Sendable {
   public var deviceIds: [Swift::String]
   public var groups: [BlueIDAccessSDK::BlueAccessObjectGroup]
   public var templates: [BlueIDAccessSDK::BlueAccessObjectTemplate]
+  public var devices: [BlueIDAccessSDK::BlueAccessObjectDevice]
   public var unknownFields: SwiftProtobuf::UnknownStorage
   nonisolated public init()
 }
@@ -5671,6 +5754,19 @@ nonisolated extension BlueIDAccessSDK::BlueAccessObjectTemplate : SwiftProtobuf:
   nonisolated public mutating func decodeMessage<D>(decoder: inout D) throws where D : SwiftProtobuf::Decoder
   nonisolated public func traverse<V>(visitor: inout V) throws where V : SwiftProtobuf::Visitor
   public static func == (lhs: BlueIDAccessSDK::BlueAccessObjectTemplate, rhs: BlueIDAccessSDK::BlueAccessObjectTemplate) -> Swift::Bool
+  nonisolated public var hashValue: Swift::Int {
+    get
+  }
+}
+nonisolated extension BlueIDAccessSDK::BlueAccessObjectDevice : SwiftProtobuf::Message, SwiftProtobuf::_MessageImplementationBase, SwiftProtobuf::_ProtoNameProviding {
+  public static let protoMessageName: Swift::String
+  public static let _protobuf_nameMap: SwiftProtobuf::_NameMap
+  nonisolated public var isInitialized: Swift::Bool {
+    get
+  }
+  nonisolated public mutating func decodeMessage<D>(decoder: inout D) throws where D : SwiftProtobuf::Decoder
+  nonisolated public func traverse<V>(visitor: inout V) throws where V : SwiftProtobuf::Visitor
+  public static func == (lhs: BlueIDAccessSDK::BlueAccessObjectDevice, rhs: BlueIDAccessSDK::BlueAccessObjectDevice) -> Swift::Bool
   nonisolated public var hashValue: Swift::Int {
     get
   }
@@ -7037,6 +7133,10 @@ public struct BlueIsScanningActiveCommand {
 public struct BlueCheckBluetoothPermissionCommand {
   public func run() -> Swift::String
 }
+public struct BlueTerminateConnectionCommand {
+  @discardableResult
+  public func run(deviceID: Swift::String) -> Swift::Bool
+}
 public protocol BlueTaskRunner {
   func getTasks() -> [BlueIDAccessSDK::BlueTask]
   func execute(_ throwWhenFail: Swift::Bool) async throws
@@ -7084,6 +7184,9 @@ extension BlueIDAccessSDK::BlueLocalTimestamp : Swift::Encodable, Swift::Decodab
   nonisolated public func encode(to encoder: any Swift::Encoder) throws
 }
 extension BlueIDAccessSDK::BlueAccessObject : Swift::Decodable {
+  nonisolated public init(from decoder: any Swift::Decoder) throws
+}
+extension BlueIDAccessSDK::BlueAccessObjectDevice : Swift::Decodable {
   nonisolated public init(from decoder: any Swift::Decoder) throws
 }
 extension BlueIDAccessSDK::BlueAccessObjectTemplate : Swift::Decodable {

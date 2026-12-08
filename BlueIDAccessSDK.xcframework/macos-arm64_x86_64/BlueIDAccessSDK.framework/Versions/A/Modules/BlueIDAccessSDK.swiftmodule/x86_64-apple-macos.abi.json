@@ -3728,6 +3728,51 @@
           },
           {
             "kind": "Var",
+            "name": "getDeviceServiceStatus",
+            "printedName": "getDeviceServiceStatus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueGetDeviceServiceStatusCommand",
+                "printedName": "BlueIDAccessSDK.BlueGetDeviceServiceStatusCommand",
+                "usr": "s:15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A8CommandsV22getDeviceServiceStatusAA0a3GetfgH7CommandCvp",
+            "mangledName": "$s15BlueIDAccessSDK0A8CommandsV22getDeviceServiceStatusAA0a3GetfgH7CommandCvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BlueGetDeviceServiceStatusCommand",
+                    "printedName": "BlueIDAccessSDK.BlueGetDeviceServiceStatusCommand",
+                    "usr": "s:15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A8CommandsV22getDeviceServiceStatusAA0a3GetfgH7CommandCvg",
+                "mangledName": "$s15BlueIDAccessSDK0A8CommandsV22getDeviceServiceStatusAA0a3GetfgH7CommandCvg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "provisioningNGDevice",
             "printedName": "provisioningNGDevice",
             "children": [
@@ -3990,6 +4035,51 @@
                 "declKind": "Accessor",
                 "usr": "s:15BlueIDAccessSDK0A8CommandsV15openAppSettingsAA0a4OpenfG7CommandVvg",
                 "mangledName": "$s15BlueIDAccessSDK0A8CommandsV15openAppSettingsAA0a4OpenfG7CommandVvg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "terminateConnection",
+            "printedName": "terminateConnection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueTerminateConnectionCommand",
+                "printedName": "BlueIDAccessSDK.BlueTerminateConnectionCommand",
+                "usr": "s:15BlueIDAccessSDK0A26TerminateConnectionCommandV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A8CommandsV19terminateConnectionAA0a9TerminateF7CommandVvp",
+            "mangledName": "$s15BlueIDAccessSDK0A8CommandsV19terminateConnectionAA0a9TerminateF7CommandVvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BlueTerminateConnectionCommand",
+                    "printedName": "BlueIDAccessSDK.BlueTerminateConnectionCommand",
+                    "usr": "s:15BlueIDAccessSDK0A26TerminateConnectionCommandV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A8CommandsV19terminateConnectionAA0a9TerminateF7CommandVvg",
+                "mangledName": "$s15BlueIDAccessSDK0A8CommandsV19terminateConnectionAA0a9TerminateF7CommandVvg",
                 "moduleName": "BlueIDAccessSDK",
                 "implicit": true,
                 "accessorKind": "get"
@@ -21808,6 +21898,83 @@
         "moduleName": "BlueIDAccessSDK",
         "declAttributes": [
           "AccessControl"
+        ],
+        "superclassUsr": "s:15BlueIDAccessSDK0A15SdkAsyncCommandC",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "BlueIDAccessSDK.BlueSdkAsyncCommand"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BlueGetDeviceServiceStatusCommand",
+        "printedName": "BlueGetDeviceServiceStatusCommand",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "runAsync",
+            "printedName": "runAsync(identityID:deviceID:status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueSystemStatusExt",
+                "printedName": "BlueIDAccessSDK.BlueSystemStatusExt",
+                "usr": "s:15BlueIDAccessSDK0A15SystemStatusExtV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BlueSystemStatus",
+                "printedName": "BlueIDAccessSDK.BlueSystemStatus",
+                "usr": "s:15BlueIDAccessSDK0A12SystemStatusV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC8runAsync10identityID06deviceL06statusAA0a6SystemG3ExtVSS_SSAA0aoG0VtYaKF",
+            "mangledName": "$s15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC8runAsync10identityID06deviceL06statusAA0a6SystemG3ExtVSS_SSAA0aoG0VtYaKF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC",
+        "mangledName": "$s15BlueIDAccessSDK0A29GetDeviceServiceStatusCommandC",
+        "moduleName": "BlueIDAccessSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
         ],
         "superclassUsr": "s:15BlueIDAccessSDK0A15SdkAsyncCommandC",
         "hasMissingDesignatedInitializers": true,
@@ -125406,6 +125573,1851 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "BlueAccessObjectDevice",
+        "printedName": "BlueAccessObjectDevice",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "deviceID",
+            "printedName": "deviceID",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV8deviceIDSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasDeviceID",
+            "printedName": "hasDeviceID",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV03hasF2IDSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV03hasF2IDSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV03hasF2IDSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV03hasF2IDSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearDeviceID",
+            "printedName": "clearDeviceID()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV05clearF2IDyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV05clearF2IDyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hardwareType",
+            "printedName": "hardwareType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareTypeSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasHardwareType",
+            "printedName": "hasHardwareType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareTypeSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareTypeSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareTypeSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareTypeSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearHardwareType",
+            "printedName": "clearHardwareType()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV17clearHardwareTypeyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV17clearHardwareTypeyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "vendorName",
+            "printedName": "vendorName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV10vendorNameSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasVendorName",
+            "printedName": "hasVendorName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13hasVendorNameSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13hasVendorNameSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13hasVendorNameSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13hasVendorNameSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearVendorName",
+            "printedName": "clearVendorName()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15clearVendorNameyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15clearVendorNameyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hardwareName",
+            "printedName": "hardwareName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hardwareNameSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasHardwareName",
+            "printedName": "hasHardwareName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareNameSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareNameSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareNameSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasHardwareNameSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearHardwareName",
+            "printedName": "clearHardwareName()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV17clearHardwareNameyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV17clearHardwareNameyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hardwareVersion",
+            "printedName": "hardwareVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt32",
+                "printedName": "Swift.UInt32",
+                "usr": "s:s6UInt32V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32Vvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32VvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hardwareVersions6UInt32VvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasHardwareVersion",
+            "printedName": "hasHardwareVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18hasHardwareVersionSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18hasHardwareVersionSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18hasHardwareVersionSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18hasHardwareVersionSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearHardwareVersion",
+            "printedName": "clearHardwareVersion()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV20clearHardwareVersionyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV20clearHardwareVersionyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "serialNumber",
+            "printedName": "serialNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12serialNumberSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasSerialNumber",
+            "printedName": "hasSerialNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasSerialNumberSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasSerialNumberSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV15hasSerialNumberSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV15hasSerialNumberSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearSerialNumber",
+            "printedName": "clearSerialNumber()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV17clearSerialNumberyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV17clearSerialNumberyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "claimedAt",
+            "printedName": "claimedAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9claimedAtSSvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasClaimedAt",
+            "printedName": "hasClaimedAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hasClaimedAtSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hasClaimedAtSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV12hasClaimedAtSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV12hasClaimedAtSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearClaimedAt",
+            "printedName": "clearClaimedAt()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV14clearClaimedAtyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV14clearClaimedAtyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "applicationVersion",
+            "printedName": "applicationVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt32",
+                "printedName": "Swift.UInt32",
+                "usr": "s:s6UInt32V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32Vvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32VvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV18applicationVersions6UInt32VvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasApplicationVersion",
+            "printedName": "hasApplicationVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV21hasApplicationVersionSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV21hasApplicationVersionSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV21hasApplicationVersionSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV21hasApplicationVersionSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearApplicationVersion",
+            "printedName": "clearApplicationVersion()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV23clearApplicationVersionyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV23clearApplicationVersionyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "applicationVersionTest",
+            "printedName": "applicationVersionTest",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt32",
+                "printedName": "Swift.UInt32",
+                "usr": "s:s6UInt32V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt32",
+                    "printedName": "Swift.UInt32",
+                    "usr": "s:s6UInt32V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32Vvs",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32VvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV22applicationVersionTests6UInt32VvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasApplicationVersionTest",
+            "printedName": "hasApplicationVersionTest",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV25hasApplicationVersionTestSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV25hasApplicationVersionTestSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV25hasApplicationVersionTestSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV25hasApplicationVersionTestSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "clearApplicationVersionTest",
+            "printedName": "clearApplicationVersionTest()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV27clearApplicationVersionTestyyF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV27clearApplicationVersionTestyyF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Var",
+            "name": "unknownFields",
+            "printedName": "unknownFields",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UnknownStorage",
+                "printedName": "SwiftProtobuf.UnknownStorage",
+                "usr": "s:13SwiftProtobuf14UnknownStorageV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UnknownStorage",
+                    "printedName": "SwiftProtobuf.UnknownStorage",
+                    "usr": "s:13SwiftProtobuf14UnknownStorageV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UnknownStorage",
+                    "printedName": "SwiftProtobuf.UnknownStorage",
+                    "usr": "s:13SwiftProtobuf14UnknownStorageV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvs",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvs",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvM",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13unknownFields13SwiftProtobuf14UnknownStorageVvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueAccessObjectDevice",
+                "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceVACycfc",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceVACycfc",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "protoMessageName",
+            "printedName": "protoMessageName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV16protoMessageNameSSvpZ",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV16protoMessageNameSSvpZ",
+            "moduleName": "BlueIDAccessSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV16protoMessageNameSSvgZ",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV16protoMessageNameSSvgZ",
+                "moduleName": "BlueIDAccessSDK",
+                "static": true,
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_protobuf_nameMap",
+            "printedName": "_protobuf_nameMap",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "_NameMap",
+                "printedName": "SwiftProtobuf._NameMap",
+                "usr": "s:13SwiftProtobuf8_NameMapV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV17_protobuf_nameMap13SwiftProtobuf05_NameI0VvpZ",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV17_protobuf_nameMap13SwiftProtobuf05_NameI0VvpZ",
+            "moduleName": "BlueIDAccessSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "_NameMap",
+                    "printedName": "SwiftProtobuf._NameMap",
+                    "usr": "s:13SwiftProtobuf8_NameMapV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV17_protobuf_nameMap13SwiftProtobuf05_NameI0VvgZ",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV17_protobuf_nameMap13SwiftProtobuf05_NameI0VvgZ",
+                "moduleName": "BlueIDAccessSDK",
+                "static": true,
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInitialized",
+            "printedName": "isInitialized",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13isInitializedSbvp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13isInitializedSbvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13isInitializedSbvg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13isInitializedSbvg",
+                "moduleName": "BlueIDAccessSDK",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "decodeMessage",
+            "printedName": "decodeMessage(decoder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0",
+                "paramValueOwnership": "InOut"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV13decodeMessage7decoderyxz_tK13SwiftProtobuf7DecoderRzlF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV13decodeMessage7decoderyxz_tK13SwiftProtobuf7DecoderRzlF",
+            "moduleName": "BlueIDAccessSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SwiftProtobuf.Decoder>",
+            "sugared_genericSig": "<D where D : SwiftProtobuf.Decoder>",
+            "declAttributes": [
+              "Nonisolated",
+              "Mutating",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Function",
+            "name": "traverse",
+            "printedName": "traverse(visitor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0",
+                "paramValueOwnership": "InOut"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV8traverse7visitoryxz_tK13SwiftProtobuf7VisitorRzlF",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV8traverse7visitoryxz_tK13SwiftProtobuf7VisitorRzlF",
+            "moduleName": "BlueIDAccessSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SwiftProtobuf.Visitor>",
+            "sugared_genericSig": "<V where V : SwiftProtobuf.Visitor>",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BlueAccessObjectDevice",
+                "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BlueAccessObjectDevice",
+                "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV2eeoiySbAC_ACtFZ",
+            "moduleName": "BlueIDAccessSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9hashValueSivp",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9hashValueSivp",
+            "moduleName": "BlueIDAccessSDK",
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV9hashValueSivg",
+                "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV9hashValueSivg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BlueAccessObjectDevice",
+                "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "Nonisolated",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV",
+        "mangledName": "$s15BlueIDAccessSDK0A18AccessObjectDeviceV",
+        "moduleName": "BlueIDAccessSDK",
+        "declAttributes": [
+          "Nonisolated",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_MessageImplementationBase",
+            "printedName": "_MessageImplementationBase",
+            "usr": "s:13SwiftProtobuf26_MessageImplementationBaseP",
+            "mangledName": "$s13SwiftProtobuf26_MessageImplementationBaseP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Message",
+            "printedName": "Message",
+            "usr": "s:13SwiftProtobuf7MessageP",
+            "mangledName": "$s13SwiftProtobuf7MessageP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ProtoNameProviding",
+            "printedName": "_ProtoNameProviding",
+            "usr": "s:13SwiftProtobuf19_ProtoNameProvidingP",
+            "mangledName": "$s13SwiftProtobuf19_ProtoNameProvidingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "BlueAccessObject",
         "printedName": "BlueAccessObject",
         "children": [
@@ -126322,6 +128334,116 @@
                 "declKind": "Accessor",
                 "usr": "s:15BlueIDAccessSDK0A12AccessObjectV9templatesSayAA0adE8TemplateVGvM",
                 "mangledName": "$s15BlueIDAccessSDK0A12AccessObjectV9templatesSayAA0adE8TemplateVGvM",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "devices",
+            "printedName": "devices",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[BlueIDAccessSDK.BlueAccessObjectDevice]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BlueAccessObjectDevice",
+                    "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                    "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvp",
+            "mangledName": "$s15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvp",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[BlueIDAccessSDK.BlueAccessObjectDevice]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BlueAccessObjectDevice",
+                        "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                        "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvg",
+                "mangledName": "$s15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvg",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[BlueIDAccessSDK.BlueAccessObjectDevice]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BlueAccessObjectDevice",
+                        "printedName": "BlueIDAccessSDK.BlueAccessObjectDevice",
+                        "usr": "s:15BlueIDAccessSDK0A18AccessObjectDeviceV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvs",
+                "mangledName": "$s15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvs",
+                "moduleName": "BlueIDAccessSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvM",
+                "mangledName": "$s15BlueIDAccessSDK0A12AccessObjectV7devicesSayAA0adE6DeviceVGvM",
                 "moduleName": "BlueIDAccessSDK",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -171507,6 +173629,66 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "BlueTerminateConnectionCommand",
+        "printedName": "BlueTerminateConnectionCommand",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "run",
+            "printedName": "run(deviceID:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15BlueIDAccessSDK0A26TerminateConnectionCommandV3run8deviceIDSbSS_tF",
+            "mangledName": "$s15BlueIDAccessSDK0A26TerminateConnectionCommandV3run8deviceIDSbSS_tF",
+            "moduleName": "BlueIDAccessSDK",
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:15BlueIDAccessSDK0A26TerminateConnectionCommandV",
+        "mangledName": "$s15BlueIDAccessSDK0A26TerminateConnectionCommandV",
+        "moduleName": "BlueIDAccessSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -181501,7 +183683,7 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueCommands.swift",
       "kind": "Dictionary",
-      "offset": 12248,
+      "offset": 12411,
       "length": 3,
       "value": "[]"
     },
@@ -181599,28 +183781,28 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueTerminal.swift",
       "kind": "FloatLiteral",
-      "offset": 26646,
+      "offset": 26993,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueTerminal.swift",
       "kind": "FloatLiteral",
-      "offset": 28834,
+      "offset": 29181,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueTerminal.swift",
       "kind": "BooleanLiteral",
-      "offset": 28965,
+      "offset": 29312,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/BlueTerminal.swift",
       "kind": "FloatLiteral",
-      "offset": 31492,
+      "offset": 31839,
       "length": 4,
       "value": "30.0"
     },
@@ -181629,7 +183811,7 @@
       "kind": "StringLiteral",
       "offset": 116,
       "length": 9,
-      "value": "\"12.66.0\""
+      "value": "\"12.67.0\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccess.swift",
@@ -185204,567 +187386,588 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 68146,
+      "offset": 72992,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 68197,
+      "offset": 73043,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 68254,
+      "offset": 73100,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 68809,
+      "offset": 73153,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 76483,
+      "offset": 73708,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 78598,
+      "offset": 81382,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 86693,
+      "offset": 83497,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 86756,
+      "offset": 91592,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 86818,
+      "offset": 91655,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 93770,
+      "offset": 91717,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 95965,
+      "offset": 98669,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 98154,
+      "offset": 100864,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 99643,
+      "offset": 103053,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "Array",
-      "offset": 103535,
+      "offset": 104542,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
+      "kind": "Array",
+      "offset": 108434,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 103839,
+      "offset": 108738,
       "length": 42,
       "value": "\"\u0000\u0001BluetoothDevice\u0000\u0001UWBDevice\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 104051,
+      "offset": 108950,
       "length": 67,
       "value": "\"\u0000\u0001Succeeded\u0000\u0001Failed\u0000\u0001NotNeeded\u0000\u0001Unsupported\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 104276,
+      "offset": 109175,
       "length": 140,
       "value": "\"\u0000\u0001BlueCredentialMediumMobile\u0000\u0001BlueCredentialMediumOffline\u0000\u0001BlueCredentialMediumQrCode\u0000\u0001BlueCredentialMediumApplePass\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 104601,
+      "offset": 109500,
       "length": 10,
       "value": "\"BlueI18n\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 104685,
+      "offset": 109584,
       "length": 2597,
       "value": "\"\u0000\u0001nfcWaitMessage\u0000\u0001nfcOssSuccessReadConfigurationMessage\u0000\u0001nfcOssSuccessUpdateConfigurationMessage\u0000\u0001nfcOssSuccessClearEventsMessage\u0000\u0001nfcOssSuccessIsProvisionedMessage\u0000\u0001nfcOssSuccessProvisionMessage\u0000\u0001nfcOssSuccessUnprovisionMessage\u0000\u0001nfcOssSuccessFormatMessage\u0000\u0001nfcInitializingWritingProcess\u0000\u0001openViaOssTitle\u0000\u0001openViaOssWaitMessage\u0000\u0001openViaOssAccessGrantedTitle\u0000\u0001openViaOssAccessGrantedMessage\u0000\u0001openViaOssAccessGrantedLockEngagedTitle\u0000\u0001openViaOssAccessGrantedLockEngagedMessage\u0000\u0001openViaOssAccessGrantedLockDisengagedTitle\u0000\u0001openViaOssAccessGrantedLockDisengagedMessage\u0000\u0001openViaOssAccessGrantedExtendedTimeMessage\u0000\u0001openViaOssAccessDeniedTitle\u0000\u0001openViaOssAccessDeniedMessage\u0000\u0001openViaOssAccessDeniedScheduleMismatchMessage\u0000\u0001openViaOssErrorTitle\u0000\u0001cmnCancelLabel\u0000\u0001cmnCloseLabel\u0000\u0001syncDeviceInProgressTitle\u0000\u0001syncDeviceFailedTitle\u0000\u0001syncDeviceCancellingTitle\u0000\u0001syncDeviceCompletedTitle\u0000\u0001syncDeviceGetAuthenticationTokenTaskLabel\u0000\u0001syncDeviceRetrieveDeviceConfigurationTaskLabel\u0000\u0001syncDeviceUpdateDeviceConfigurationTaskLabel\u0000\u0001syncDeviceUpdateDeviceTimeTaskLabel\u0000\u0001syncDeviceWaitForDeviceToRestartTaskLabel\u0000\u0001syncDevicePushEventLogsTaskLabel\u0000\u0001syncDevicePushSystemLogsTaskLabel\u0000\u0001syncDeviceRetrieveBlacklistEntriesTaskLabel\u0000\u0001syncDeviceDeployBlacklistEntriesTaskLabel\u0000\u0001syncDeviceRetrieveSystemStatusTaskLabel\u0000\u0001syncDevicePushSystemStatusTaskLabel\u0000\u0001syncDeviceCheckLatestFWLabel\u0000\u0001dfuInProgressTitle\u0000\u0001dfuFailedTitle\u0000\u0001dfuCancellingTitle\u0000\u0001dfuCompletedTitle\u0000\u0001getAuthenticationTokenTaskLabel\u0000\u0001dfuCheckLatestFWLabel\u0000\u0001dfuDownloadLatestFWLabel\u0000\u0001dfuPrepareUpdateLabel\u0000\u0001dfuStartBootloaderLabel\u0000\u0001dfuInitializationLabel\u0000\u0001dfuUpdateFWLabel\u0000\u0001waitForDeviceToRestartTaskLabel\u0000\u0001accessTypeDefaultTime\u0000\u0001accessTypeExtendedTime\u0000\u0001accessTypeToggle\u0000\u0001accessTypeClose\u0000\u0001accessTypeCustomTime\u0000\u0001openViaOssSoSelectAccessTypeTitle\u0000\u0001openViaOssSoSelectAccessTypeMessage\u0000\u0001provisioningDone\u0000\u0002\u0002checkCurrentAVR\u0000\u0001checkIfAVRUpdateNedded\u0000\u0001downloadAVR\u0000\u0001downloadingAVR\u0000\u0001updateAVR\u0000\u0001avrIsAlreadyUpToDate\u0000\u0001noAccessWritten\u0000\u0001deniedLockerOwnerMismatch\u0000\u0002\u001FnfcTransponderConnected\u0000\u0001nfcTransponderDisconnected\u0000\u0001nfcTransponderSuccessReadMessage\u0000\u0001nfcKioskRefreshTransponderNoRefreshNeededMessage\u0000\u0001nfcKioskRefreshTransponderPartialRefreshMessage\u0000\u0001nfcKioskRefreshTransponderHoldYourCardSteadyMessage\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 151904,
+      "offset": 156803,
       "length": 28,
       "value": "\"BlueDeviceDetailsBluetooth\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 152006,
+      "offset": 156905,
       "length": 45,
       "value": "\"\u0000\u0001rssi\u0000\u0001txPower\u0000\u0001isIBeacon\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 154232,
+      "offset": 159131,
       "length": 22,
       "value": "\"BlueDeviceDetailsUWB\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 154328,
+      "offset": 159227,
       "length": 18,
       "value": "\"\u0000\u0001notUsed\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 155928,
+      "offset": 160827,
       "length": 16,
       "value": "\"BlueDeviceInfo\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 156018,
+      "offset": 160917,
       "length": 106,
       "value": "\"\u0000\u0001deviceType\u0000\u0001deviceId\u0000\u0001distanceMeters\u0000\u0001manufacturerInfo\u0000\u0001bluetooth\u0000\u0001uwb\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 160120,
+      "offset": 165019,
       "length": 14,
       "value": "\"BlueIdentity\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 160208,
+      "offset": 165107,
       "length": 228,
       "value": "\"\u0000\u0001identityId\u0000\u0001role\u0000\u0001name\u0000\u0001description\u0000\u0001receiverName\u0000\u0001validFrom\u0000\u0001validTo\u0000\u0001organization\u0000\u0001organizationName\u0000\u0001siteId\u0000\u0001siteName\u0000\u0001privateKey\u0000\u0001status\u0000\u0001syncedUntil\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 168509,
+      "offset": 173408,
       "length": 20,
       "value": "\"BlueIdentitiesList\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 168603,
+      "offset": 173502,
       "length": 21,
       "value": "\"\u0000\u0001identities\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 169965,
+      "offset": 174864,
       "length": 18,
       "value": "\"BlueAccessDevice\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 170057,
+      "offset": 174956,
       "length": 146,
       "value": "\"\u0000\u0001deviceId\u0000\u0001objectName\u0000\u0001objectId\u0000\u0001deviceStatus\u0000\u0001isAllowNearByOpen\u0000\u0001isLocker\u0000\u0001lockerOwnedBy\u0000\u0001identityId\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 173662,
+      "offset": 178561,
       "length": 22,
       "value": "\"BlueAccessDeviceList\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 173758,
+      "offset": 178657,
       "length": 18,
       "value": "\"\u0000\u0001devices\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 175108,
+      "offset": 180007,
       "length": 23,
       "value": "\"BlueAccessObjectGroup\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 175205,
+      "offset": 180104,
       "length": 24,
       "value": "\"\u0000\u0001id\u0000\u0001name\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 177082,
+      "offset": 181981,
       "length": 26,
       "value": "\"BlueAccessObjectTemplate\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 177182,
+      "offset": 182081,
       "length": 24,
       "value": "\"\u0000\u0001id\u0000\u0001name\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 179057,
+      "offset": 183962,
+      "length": 24,
+      "value": "\"BlueAccessObjectDevice\""
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 184060,
+      "length": 185,
+      "value": "\"\u0000\u0001deviceId\u0000\u0001hardwareType\u0000\u0001vendorName\u0000\u0001hardwareName\u0000\u0001hardwareVersion\u0000\u0001serialNumber\u0000\u0001claimedAt\u0000\u0001applicationVersion\u0000\u0001applicationVersionTest\u0000\""
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 188074,
       "length": 18,
       "value": "\"BlueAccessObject\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 179149,
-      "length": 103,
-      "value": "\"\u0000\u0003_id\u0000\u0001objectId\u0000\u0001name\u0000\u0001description\u0000\u0001deviceIds\u0000\u0001groups\u0000\u0001templates\u0000\""
+      "offset": 188166,
+      "length": 117,
+      "value": "\"\u0000\u0003_id\u0000\u0001objectId\u0000\u0001name\u0000\u0001description\u0000\u0001deviceIds\u0000\u0001groups\u0000\u0001templates\u0000\u0001devices\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 182591,
+      "offset": 191952,
       "length": 22,
       "value": "\"BlueAccessObjectList\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 182687,
+      "offset": 192048,
       "length": 18,
       "value": "\"\u0000\u0001objects\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 184032,
+      "offset": 193393,
       "length": 18,
       "value": "\"BlueHardwareInfo\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 184124,
+      "offset": 193485,
       "length": 70,
       "value": "\"\u0000\u0001name\u0000\u0001vendor\u0000\u0001vendorName\u0000\u0001version\u0000\u0001type\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 186933,
+      "offset": 196294,
       "length": 21,
       "value": "\"BlueSystemStatusExt\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 187028,
+      "offset": 196389,
       "length": 140,
       "value": "\"\u0000\u0001status\u0000\u0001newFirmwareVersionAvailable\u0000\u0001newTestFirmwareVersionAvailable\u0000\u0001newConfigurationAvailable\u0000\u0001hardwareInfo\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 190153,
+      "offset": 199514,
       "length": 26,
       "value": "\"BlueRefreshOssSoIdentity\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 190253,
+      "offset": 199614,
       "length": 54,
       "value": "\"\u0000\u0001identityId\u0000\u0001status\u0000\u0001configuration\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 192560,
+      "offset": 201921,
       "length": 28,
       "value": "\"BlueRefreshOssSoIdentities\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 192662,
+      "offset": 202023,
       "length": 21,
       "value": "\"\u0000\u0001identities\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 194047,
+      "offset": 203408,
       "length": 25,
       "value": "\"BlueSynchronizeIdentity\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 194146,
+      "offset": 203507,
       "length": 61,
       "value": "\"\u0000\u0001identityId\u0000\u0001returnCode\u0000\u0001errorDescription\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 196419,
+      "offset": 205780,
       "length": 27,
       "value": "\"BlueSynchronizeIdentities\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 196520,
+      "offset": 205881,
       "length": 21,
       "value": "\"\u0000\u0001identities\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 197909,
+      "offset": 207270,
       "length": 31,
       "value": "\"BlueLegacyProvisioningRequest\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 198014,
+      "offset": 207375,
       "length": 111,
       "value": "\"\u0000\u0001deviceId\u0000\u0001soid\u0000\u0001vendor\u0000\u0001hardwareType\u0000\u0001hardwareVersion\u0000\u0001hardwareSerialNumber\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 201275,
+      "offset": 210636,
       "length": 32,
       "value": "\"BlueLegacyProvisioningResponse\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 201381,
+      "offset": 210742,
       "length": 70,
       "value": "\"\u0000\u0001deviceId\u0000\u0001objectId\u0000\u0001objectName\u0000\u0001provisioning\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 204079,
+      "offset": 213440,
       "length": 34,
       "value": "\"BlueRefreshTransponderResultItem\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 204187,
+      "offset": 213548,
       "length": 78,
       "value": "\"\u0000\u0001credentialId\u0000\u0001error\u0000\u0001validTo\u0000\u0001keyName\u0000\u0001siteName\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 206987,
+      "offset": 216348,
       "length": 30,
       "value": "\"BlueRefreshTransponderResult\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 207091,
+      "offset": 216452,
       "length": 45,
       "value": "\"\u0000\u0001updated\u0000\u0001skipped\u0000\u0001failed\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 209137,
+      "offset": 218498,
       "length": 22,
       "value": "\"BlueAccessCredential\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 209233,
+      "offset": 218594,
       "length": 224,
       "value": "\"\u0000\u0001credentialId\u0000\u0001credentialType\u0000\u0001name\u0000\u0001description\u0000\u0001siteId\u0000\u0001siteName\u0000\u0001validFrom\u0000\u0001validTo\u0000\u0001validity\u0000\u0001privateKey\u0000\u0001receiverName\u0000\u0001organisation\u0000\u0001organisationName\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 217450,
+      "offset": 226811,
       "length": 26,
       "value": "\"BlueAccessCredentialList\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 217550,
+      "offset": 226911,
       "length": 22,
       "value": "\"\u0000\u0001credentials\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 218941,
+      "offset": 228302,
       "length": 28,
       "value": "\"BlueRefreshOssSoCredential\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 219043,
+      "offset": 228404,
       "length": 56,
       "value": "\"\u0000\u0001credentialId\u0000\u0001status\u0000\u0001configuration\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 221436,
+      "offset": 230797,
       "length": 29,
       "value": "\"BlueRefreshOssSoCredentials\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 221539,
+      "offset": 230900,
       "length": 22,
       "value": "\"\u0000\u0001credentials\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 222941,
+      "offset": 232302,
       "length": 33,
       "value": "\"BlueSynchronizeAccessCredential\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 223048,
+      "offset": 232409,
       "length": 63,
       "value": "\"\u0000\u0001credentialId\u0000\u0001returnCode\u0000\u0001errorDescription\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 225425,
+      "offset": 234786,
       "length": 34,
       "value": "\"BlueSynchronizeAccessCredentials\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 225533,
+      "offset": 234894,
       "length": 22,
       "value": "\"\u0000\u0001credentials\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 226926,
+      "offset": 236287,
       "length": 14,
       "value": "\"BlueSiteName\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 227014,
+      "offset": 236375,
       "length": 15,
       "value": "\"\u0000\u0001name\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 228599,
+      "offset": 237960,
       "length": 31,
       "value": "\"BlueCredentialIdentityDetails\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 228704,
+      "offset": 238065,
       "length": 42,
       "value": "\"\u0000\u0001identity\u0000\u0001offlineSiteNames\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 230820,
+      "offset": 240181,
       "length": 32,
       "value": "\"BlueBlacklistCredentialDetails\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 230926,
+      "offset": 240287,
       "length": 114,
       "value": "\"\u0000\u0001credentialId\u0000\u0001medium\u0000\u0001identityId\u0000\u0001identityName\u0000\u0001identityDescription\u0000\u0001nfcCardId\u0000\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 234031,
+      "offset": 243392,
       "length": 36,
       "value": "\"BlueBlacklistCredentialDetailsList\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/pb\/BlueSDK.pb.swift",
       "kind": "StringLiteral",
-      "offset": 234141,
+      "offset": 243502,
       "length": 22,
       "value": "\"\u0000\u0001credentials\u0000\""
     },
@@ -186231,6 +188434,13 @@
       "value": "[]"
     },
     {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/bluetooth\/BlueBluetooth.swift",
+      "kind": "Dictionary",
+      "offset": 24360,
+      "length": 3,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/bluetooth\/BlueDeviceBluetooth.swift",
       "kind": "IntegerLiteral",
       "offset": 787,
@@ -186492,7 +188702,7 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "IntegerLiteral",
-      "offset": 2699,
+      "offset": 2901,
       "length": 1,
       "value": "2"
     },
@@ -186674,14 +188884,14 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/utils\/Extensions.swift",
       "kind": "IntegerLiteral",
-      "offset": 15495,
+      "offset": 17550,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/utils\/Extensions.swift",
       "kind": "IntegerLiteral",
-      "offset": 15533,
+      "offset": 17588,
       "length": 1,
       "value": "1"
     },
