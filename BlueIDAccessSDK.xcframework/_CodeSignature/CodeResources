@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/BlueIDAccessSDK.framework/BlueIDAccessSDK</key>
 		<data>
-		X3ys6HcwpHsCpolT+tfeiiuiHtM=
+		VmtLZFySikw8O/LPyOI+C8QwMpU=
 		</data>
 		<key>ios-arm64/BlueIDAccessSDK.framework/Headers/BlueIDAccessSDKFramework.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		b803JO2hbui8i7CyepAHEBxl+9s=
+		uDqr2Xg33pSGPZZDZkFYDEc6HWk=
 		</data>
 		<key>ios-arm64/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>ios-arm64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/DWARF/BlueIDAccessSDK</key>
 		<data>
-		85bXSttVka/WzZL2esc9wUFXHLM=
+		ucdQn01Pcvia957olVEcDimPg2w=
 		</data>
 		<key>ios-arm64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<data>
-		TiSsOeejiHpk+eklRJqwH2S3Ewk=
+		KC7cS5Wpktg8Ovom7f8LAhspRMM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/BlueIDAccessSDK</key>
 		<data>
-		nC5uDIJ5JaW0MWGDUZURl3IIO1M=
+		m/jO6UelwcrZL7PZIggKmT2WRp8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Headers/BlueIDAccessSDKFramework.h</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		b803JO2hbui8i7CyepAHEBxl+9s=
+		uDqr2Xg33pSGPZZDZkFYDEc6HWk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		b803JO2hbui8i7CyepAHEBxl+9s=
+		uDqr2Xg33pSGPZZDZkFYDEc6HWk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		8i8hnnWFCK8YIBb5huWFdUxu6U8=
+		Dhtkj9XCQvn9LuLa8Kjy41agJZs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -106,19 +106,19 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/DWARF/BlueIDAccessSDK</key>
 		<data>
-		ZG+19vEhhLmiiS8TbQ1AdebbrXw=
+		33C/WHaZUT1uPcQNQnH3RaH2pQI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<data>
-		GDbb246tpvBofh5tI6q5O+996nA=
+		yXFMO1bKcy62fm4OgOJ7nSlKhYY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/x86_64/BlueIDAccessSDK.yml</key>
 		<data>
-		jW1xedRlxpzQI6+JqbM9C2q+Kqk=
+		7oNeLz4D8lVUFKO5KdwE8NFZ/WI=
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/BlueIDAccessSDK</key>
 		<data>
-		41Bg5z0QwLJck1rfHZRf9RPGLs8=
+		QFTkiMeP+Kx36Rsc4SBfFPyM4s8=
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Headers/BlueIDAccessSDKFramework.h</key>
 		<data>
@@ -126,7 +126,7 @@
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.abi.json</key>
 		<data>
-		XzAr4PKdyu4Tes0JZVGg0lSgIsI=
+		7+oR9pC536GSRvTgg96d47gRMUE=
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -142,7 +142,7 @@
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<data>
-		XzAr4PKdyu4Tes0JZVGg0lSgIsI=
+		7+oR9pC536GSRvTgg96d47gRMUE=
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		KuK57vzAD+A48aOcoItSarzZKc0=
+		QnyfouyKhwKDFTAumzw4OrHg96k=
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -174,15 +174,15 @@
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/DWARF/BlueIDAccessSDK</key>
 		<data>
-		4kq5jBFFrLK5V0dKQk1wSOJKvUk=
+		XF/sfJtVhDyXl71ZRSrKg9wE5ns=
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<data>
-		orXz9oaZlKpSP+98Hb+6xjtFYM8=
+		NckcdUiT4Spa3ttM257fQz1AwAg=
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/x86_64/BlueIDAccessSDK.yml</key>
 		<data>
-		VECJBC/KR01N1iydaASupiGZENo=
+		PFbVJNijZsB/X0c1J4lZO4VvilQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -191,7 +191,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DwrA8XeKF3unNIDdfZDHFasPqbhXoDMDjh51iigxvH0=
+			xyj8j2VyNeGhHHWvnZRFONjef3jJ2EQbHWqqb5gqE6M=
 			</data>
 		</dict>
 		<key>ios-arm64/BlueIDAccessSDK.framework/Headers/BlueIDAccessSDKFramework.h</key>
@@ -212,7 +212,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			krZN95fFPKqQ2EaNpc0EUuOtoNvtwfJ6TWvYDAOUztk=
+			YYRa+/yqb/4DMgsciY03vcAn6/wgBxV6u52dKWYHMIs=
 			</data>
 		</dict>
 		<key>ios-arm64/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -254,21 +254,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fF2WyJMaarw/2FcbuDl60nsDaUdXvBvMzl6sBaqwWZU=
+			itgLUgrAnE+wsWuqnYGXQGr3os9gEFxHDX//sCGDva8=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			au/kq1LyXkh1w5ub/piYLOTOzARbbS7TQBTZ/kOywuQ=
+			8WUHmKAMT4IHPM0WFAkA3LVedzYilkpj067nlxtI/nw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/BlueIDAccessSDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VLGEtzOPOlwkTpTDBXWxclEcH2cLKjbb+7fAWonl2xI=
+			HNlAO8VF56mmPMxt4tECFxzbNhFCNVY4VAq5Vy8h+aM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Headers/BlueIDAccessSDKFramework.h</key>
@@ -289,7 +289,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			krZN95fFPKqQ2EaNpc0EUuOtoNvtwfJ6TWvYDAOUztk=
+			YYRa+/yqb/4DMgsciY03vcAn6/wgBxV6u52dKWYHMIs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -317,7 +317,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			krZN95fFPKqQ2EaNpc0EUuOtoNvtwfJ6TWvYDAOUztk=
+			YYRa+/yqb/4DMgsciY03vcAn6/wgBxV6u52dKWYHMIs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueIDAccessSDK.framework/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -352,7 +352,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5Z/VOzokTEgBA+HJa6wTi/gx4SyCq/82Qoi1+sbE9Pc=
+			qtind3plkP4rmZbveazuY3BqsZ8VJIjR2xgfL5gEsAU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Info.plist</key>
@@ -366,21 +366,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9BuDjwfhrasxHN+h5SaNbR2DBhtNWta+IUZabhV/DTg=
+			Srw/aCUbNYCxFjMW9VWsQ0Ck8xCqqvtiDviw1z6PNXo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CteZUw6jAKMA5YvyHj2lgVyQtFlxdyGwTqiKmEcphiE=
+			c9/uK3xn/OT12MXY7797SOTNAYAchHqRxUPf5piT/xk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/x86_64/BlueIDAccessSDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J/cp8LMZ9iqUYiHFvHVum8T88/DU56dxgCTJyYLOcOs=
+			aFxuP1+f8bLewfm6C4+/kUxskFZdbhDcHPtuJpwgS2A=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/BlueIDAccessSDK</key>
@@ -407,7 +407,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i6awCP0BlAjXWNpLwjK80ytI1rqv3mSOUR0K8jyhV+I=
+			1KVWI4ana6gmSk33cNeRkV+r4nIRGbAN0Ugr4ZXPsyM=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Headers/BlueIDAccessSDKFramework.h</key>
@@ -421,7 +421,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bzfDjmHFKoUAyb6yUeuClxKaZ6/Q+T6wnIPQmEaw6fg=
+			dLDuCTUjImmol3g7NID0xfcyZ8FrF/VJ67YuQvqZQuk=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -449,7 +449,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bzfDjmHFKoUAyb6yUeuClxKaZ6/Q+T6wnIPQmEaw6fg=
+			dLDuCTUjImmol3g7NID0xfcyZ8FrF/VJ67YuQvqZQuk=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/A/Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
@@ -491,7 +491,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V8t9ZqgHxkK0czpX5Th8VKbSm3QmkRKOq5LKsBlhtW8=
+			vKF74PqJe+j07xlFVjeTXqJ1uH19H2LZUnEeMsonVpg=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/BlueIDAccessSDK.framework/Versions/Current</key>
@@ -510,21 +510,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lvsRhUynjx9f09MM771JAAhWr3AG+u3f8OOfF0OLL98=
+			4CwiUiP7vOCNKqiOLxaKS/v8aRgqJ3wO4//l12WqTwI=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/aarch64/BlueIDAccessSDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a/MlD5Q1/V/2HB99isXtENLsp5WWzpZuMwfKDfOXprU=
+			jitEtoVIqrBE1RrDvj8x6HFZaPJgAriqWEdYbd+EFCA=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/dSYMs/BlueIDAccessSDK.framework.dSYM/Contents/Resources/Relocations/x86_64/BlueIDAccessSDK.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hZGybqK4qwxuAUtfv3sx8aJzk+J7V3NnCNfXZat5gLE=
+			HwqBZp1ugKfsCCtOYOxivsxZWv0BFe15XAHxjLQq6jg=
 			</data>
 		</dict>
 	</dict>

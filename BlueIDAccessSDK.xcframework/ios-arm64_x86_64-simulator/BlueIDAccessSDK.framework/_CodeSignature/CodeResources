@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		b803JO2hbui8i7CyepAHEBxl+9s=
+		uDqr2Xg33pSGPZZDZkFYDEc6HWk=
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wbxZx6qO4BZCsR5FD0d5Z45iXOQ=
+		k/pCHG+3vg/z0eH2EYad26x6/pE=
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		b803JO2hbui8i7CyepAHEBxl+9s=
+		uDqr2Xg33pSGPZZDZkFYDEc6HWk=
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		IPnylR8aQo449dzSI3NNElogsNo=
+		qliZYcokXgP69Dm0RRWp3DNlSWg=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			krZN95fFPKqQ2EaNpc0EUuOtoNvtwfJ6TWvYDAOUztk=
+			YYRa+/yqb/4DMgsciY03vcAn6/wgBxV6u52dKWYHMIs=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4cEXXuVVOtvWCh6EkIrzI4E1lyOw60VHJLzGg6QHs90=
+			NGx+cmHONWl8Ol+BZQo93ZND5fDUCfKC5fcvr0Ak4KE=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			krZN95fFPKqQ2EaNpc0EUuOtoNvtwfJ6TWvYDAOUztk=
+			YYRa+/yqb/4DMgsciY03vcAn6/wgBxV6u52dKWYHMIs=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eBEYdbKPmxEth9tu1O2PZupId70st6+PeeaRUATkhjA=
+			Tz+kqd0gaspVjKqK9rDRh0+yA1adacOpC8EJFmJW/RI=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

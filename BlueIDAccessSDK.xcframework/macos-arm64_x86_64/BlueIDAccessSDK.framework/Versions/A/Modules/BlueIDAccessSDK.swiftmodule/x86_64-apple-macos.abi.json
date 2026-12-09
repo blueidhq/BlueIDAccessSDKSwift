@@ -183811,7 +183811,7 @@
       "kind": "StringLiteral",
       "offset": 116,
       "length": 9,
-      "value": "\"12.69.0\""
+      "value": "\"12.70.0\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueAccess.swift",
@@ -184207,50 +184207,92 @@
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "StringLiteral",
+      "offset": 6300,
+      "length": 9,
+      "value": "\"unknown\""
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "StringLiteral",
+      "offset": 6336,
+      "length": 9,
+      "value": "\"unknown\""
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "StringLiteral",
+      "offset": 6370,
+      "length": 13,
+      "value": "\"not-started\""
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6411,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 6868,
+      "offset": 7907,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 7067,
+      "offset": 8106,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 12727,
+      "offset": 15594,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "IntegerLiteral",
+      "offset": 17502,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
+      "kind": "IntegerLiteral",
+      "offset": 17639,
+      "length": 13,
+      "value": "5000000000"
+    },
+    {
+      "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 20593,
+      "offset": 26088,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "StringLiteral",
-      "offset": 24642,
+      "offset": 30137,
       "length": 27,
       "value": "\"BlueUpdateAccessDeviceAVR\""
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 25042,
+      "offset": 30537,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/commands\/BlueUpdateAccessDeviceFirmwareCommand.swift",
       "kind": "BooleanLiteral",
-      "offset": 32276,
+      "offset": 37771,
       "length": 4,
       "value": "true"
     },
@@ -188667,42 +188709,42 @@
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 1078,
+      "offset": 1103,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 2411,
+      "offset": 2505,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 2451,
+      "offset": 2545,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 2492,
+      "offset": 2586,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 2554,
+      "offset": 2648,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/_work\/blueid-access\/blueid-access\/build\/sdk\/apple\/BlueIDAccessSDKFramework\/BlueIDAccessSDK\/services\/BlueTaskRunner.swift",
       "kind": "IntegerLiteral",
-      "offset": 2901,
+      "offset": 2995,
       "length": 1,
       "value": "2"
     },

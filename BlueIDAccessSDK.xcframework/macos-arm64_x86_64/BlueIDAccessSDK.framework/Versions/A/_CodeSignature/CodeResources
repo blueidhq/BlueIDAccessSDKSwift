@@ -26,7 +26,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bzfDjmHFKoUAyb6yUeuClxKaZ6/Q+T6wnIPQmEaw6fg=
+			dLDuCTUjImmol3g7NID0xfcyZ8FrF/VJ67YuQvqZQuk=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -54,14 +54,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rg6l7TPHfJV0IHRrq8QbS0JjB97I++bzjRtQ5SbIvQI=
+			zMM7CL5R5E0ekH9hX6jEyQtgScj6W/cFP39HL67oRu4=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bzfDjmHFKoUAyb6yUeuClxKaZ6/Q+T6wnIPQmEaw6fg=
+			dLDuCTUjImmol3g7NID0xfcyZ8FrF/VJ67YuQvqZQuk=
 			</data>
 		</dict>
 		<key>Modules/BlueIDAccessSDK.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
@@ -89,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zHK3QZTdnPupuUzmLbVjqHvE9elufxCvhaMXCf0ZEsg=
+			rVkLxmF3zXbfdnB/bi4cJsHPZ003dixz6asw2k+F78w=
 			</data>
 		</dict>
 		<key>Resources/Info.plist</key>
